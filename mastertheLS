@@ -1,3 +1,3 @@
 #!/bin/bash
 
-ls -t -p | xargs echo | sed 's/ /, /g'
+ls -t -p | xargs echo | sed 's/ /,/g'

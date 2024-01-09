@@ -7,7 +7,14 @@ func PrintComb2() {
 		for b := '0'; b <= '9'; b++ {
 			for c := '0'; c <= '9'; c++ {
 				for d := '0'; d <= '9'; d++ {
-					if (a + b) < (c + d) {
+					str1 := string(a)
+					str2 := string(b)
+					str3 := string(c)
+					str4 := string(d)
+
+					num := str1 + str2 // parses the combined string as an integer
+					num2 := str3 + str4 // parses the combined string as an integer
+					if num < num2 {
 						z01.PrintRune(a)
 						z01.PrintRune(b)
 						z01.PrintRune(' ')

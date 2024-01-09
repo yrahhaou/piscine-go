@@ -11,9 +11,8 @@ func PrintComb2() {
 					str2 := string(b)
 					str3 := string(c)
 					str4 := string(d)
-
-					num := str1 + str2 // parses the combined string as an integer
-					num2 := str3 + str4 // parses the combined string as an integer
+					num := str1 + str2
+					num2 := str3 + str4
 					if num < num2 {
 						z01.PrintRune(a)
 						z01.PrintRune(b)

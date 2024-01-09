@@ -12,10 +12,9 @@ func PrintComb2() {
 					z01.PrintRune(' ')
 					z01.PrintRune(c)
 					if a == '0' && b == '0' && c == '0' && d == '0' {
-						z01.PrintRune('1')
-					} else {
-						z01.PrintRune(d)
+						d = d + 1
 					}
+					z01.PrintRune(d)
 					if a == '9' && b == '8' && c == '9' && d == '9' {
 						z01.PrintRune('\n')
 					} else {

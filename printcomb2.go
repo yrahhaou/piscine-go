@@ -11,7 +11,7 @@ func PrintComb2() {
 					z01.PrintRune(b)
 					z01.PrintRune(' ')
 					z01.PrintRune(c)
-					if a == '0' && b == '0' && c == '0' {
+					if a == '0' && b == '0' && c == '0' && d == '0' {
 						z01.PrintRune('1')
 					} else {
 						z01.PrintRune(d)

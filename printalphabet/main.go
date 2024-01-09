@@ -2,7 +2,7 @@ package main
 
 import "github.com/01-edu/z01"
 
-func main()  {
+func main() {
 	for s := 'a'; s <= 'z'; s++ {
 		z01.PrintRune(s)
 	}

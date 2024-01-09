@@ -10,7 +10,7 @@ func PrintComb() {
 					z01.PrintRune(i)
 					z01.PrintRune(b)
 					z01.PrintRune(c)
-					if i < 7 && b < 8 && c < 9 {
+					if i < '7' && b < '8' && c < '9' {
 						z01.PrintRune(',')
 						z01.PrintRune(' ')
 					}

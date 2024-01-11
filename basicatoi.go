@@ -1,12 +1,16 @@
 package piscine
 
-import "strconv"
-
 func BasicAtoi(s string) int {
-	b, err := strconv.Atoi(s)
-	if err != nil {
-		return 0
-	} else {
-		return b
+	a := 0
+
+	for _, n := range s {
+		if n < '0' || n > '9' {
+			return 0
+		} else {
+			v := int(n - '0')
+			a *= 10
+			a += v
+		}
 	}
+	return a
 }

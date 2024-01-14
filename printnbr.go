@@ -3,17 +3,19 @@ package piscine
 import "github.com/01-edu/z01"
 
 func PrintNbr(n int) {
+	t := 1
 	if n < 0 {
+		t = -1
 		z01.PrintRune('-')
-		n = -n
 	}
-	digits := []rune{}
-	for n > 0 {
-		digit := rune(n%10) + '0'
-		digits = append(digits, digit)
-		n /= 10
-	}
-	for i := len(digits) - 1; i >= 0; i-- {
-		z01.PrintRune(digits[i])
+	if n != 0 {
+		f := (n / 10) * t
+		if f != 0 {
+			PrintNbr(f)
+		}
+		k := (n % 10 * t) + '0'
+		z01.PrintRune(rune(k))
+	} else {
+		z01.PrintRune('0')
 	}
 }

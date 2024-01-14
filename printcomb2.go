@@ -7,7 +7,7 @@ func PrintComb2() {
 		for b := '0'; b <= '9'; b++ {
 			for c := '0'; c <= '9'; c++ {
 				for d := '0'; d <= '9'; d++ {
-					num1 := (a *10) + b
+					num1 := (a * 10) + b
 					num2 := (c * 10) + d
 					if num1 < num2 {
 						z01.PrintRune(a)

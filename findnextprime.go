@@ -6,7 +6,7 @@ func FindNextPrime(nb int) int {
 		if nb == 2 {
 			return 2
 		}
-		for i := 2; i <= (nb / 2); i++ {
+		for i := 2; i*i <= nb; i += 2 {
 			if nb%2 != 0 {
 				if nb%i == 0 {
 					if nb != i {

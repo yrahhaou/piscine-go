@@ -1,0 +1,18 @@
+package piscine
+
+func FindNextPrime(nb int) int {
+	if nb > 1 {
+		prime := 0
+		for i := 2; i <= nb; i++ {
+			if nb%i == 0 {
+				prime += 1
+				if prime > 1 {
+					prime = 0
+					i = 2
+					nb++
+				}
+			}
+		}
+	}
+	return nb
+}

@@ -6,6 +6,9 @@ func IsPrime(nb int) bool {
 		for i := 2; i <= nb; i++ {
 			if nb%i == 0 {
 				prime += 1
+				if prime > 1 {
+					return false
+				}
 			}
 		}
 		if prime == 1 {

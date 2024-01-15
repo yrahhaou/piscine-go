@@ -13,7 +13,7 @@ func FindNextPrime(nb int) int {
 					if prime > 1 {
 						prime = 0
 						i = 2
-						nb+=2
+						nb += 2
 					}
 				}
 			} else {

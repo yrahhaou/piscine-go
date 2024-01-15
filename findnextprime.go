@@ -13,6 +13,7 @@ func FindNextPrime(nb int) int {
 				}
 			}
 		}
+		return nb
 	}
-	return nb
+	return 2
 }

@@ -1,5 +1,6 @@
 package piscine
 
+// findnextprime function
 func FindNextPrime(nb int) int {
 	if nb > 1 {
 		if nb == 2 {

@@ -1,5 +1,8 @@
 package piscine
 
 func FirstRune(s string) rune {
-	return rune(s[0])
+	for _, r := range s {
+		return r
+	}
+	return 0
 }

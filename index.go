@@ -18,7 +18,7 @@ func Index(s string, toFind string) int {
 				}
 			}
 			if instr {
-				if i <= len(toFind) {
+				if i < (len(toFind) + index) {
 					str += string(r)
 				}
 			}

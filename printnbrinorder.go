@@ -33,33 +33,50 @@ func Order(numar []int) []int {
 	return numar
 }
 
+// func PrintNbrInOrder(n int) {
+// 	if n >= 0 {
+// 		if n == 0 {
+// 			z01.PrintRune('0')
+// 		} else {
+// 			ln := Nlen(n)
+// 			div := Ndiv(ln)
+// 			numar := []int{}
+// 			for b := 0; b <= ln; b++ {
+// 				num := n / div
+// 				div2 := div * 10
+// 				num2 := (n / div2) * 10
+// 				if num > 9 {
+// 					num = num - num2
+// 				}
+// 				if num != 0 {
+// 					numar = append(numar, num)
+// 				}
+// 				div /= 10
+// 			}
+// 			numar = Order(numar)
+// 			for _, i := range numar {
+// 				z01.PrintRune(rune(i + '0'))
+// 			}
+// 		}
+// 	}
+// }
+
 func PrintNbrInOrder(n int) {
-	if n >= 0 {
-		if n == 0 {
-			z01.PrintRune('0')
-		} else {
-			ln := Nlen(n)
-			div := Ndiv(ln)
-			numar := []int{}
-			for b := 0; b <= ln; b++ {
-				num := n / div
-				div2 := div * 10
-				num2 := (n / div2) * 10
-				if num > 9 {
-					num = num - num2
-				}
-				if num != 0 {
-					numar = append(numar, num)
-				}
-				div /= 10
-			}
-			numar = Order(numar)
-			nm := numar[0]
-			for i := 1; i <= len(numar)-1; i++ {
-				nm *= 10
-				nm += numar[i]
-			}
-			PrintNbr(nm)
-		}
+	if n == 0 {
+		z01.PrintRune('0')
+		return
+	}
+
+	digits := []int{}
+	for n > 0 {
+		digit := n % 10
+		digits = append(digits, digit)
+		n /= 10
+	}
+
+	digits = Order(digits)
+
+	for _, digit := range digits {
+		z01.PrintRune(rune('0' + digit))
 	}
 }

@@ -54,9 +54,12 @@ func PrintNbrInOrder(n int) {
 				div /= 10
 			}
 			numar = Order(numar)
-			for _, i := range numar {
-				z01.PrintRune(rune(i + '0'))
+			nm := numar[0]
+			for i := 1; i <= len(numar)-1; i++ {
+				nm *= 10
+				nm += numar[i]
 			}
+			PrintNbr(nm)
 		}
 	}
 }

@@ -11,7 +11,7 @@ func TrimAtoi(s string) int {
 			isnegative = true
 		}
 	}
-	if len(str) > 1 {
+	if len(str) >= 1 {
 		for _, r := range str {
 			num = (num * 10) + int(r-'0')
 		}

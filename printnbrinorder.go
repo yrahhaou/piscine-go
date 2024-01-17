@@ -34,27 +34,29 @@ func Order(numar []int) []int {
 }
 
 func PrintNbrInOrder(n int) {
-	if n == 0 {
-		z01.PrintRune('0')
-	} else {
-		ln := Nlen(n)
-		div := Ndiv(ln)
-		numar := []int{}
-		for b := 0; b <= ln; b++ {
-			num := n / div
-			div2 := div * 10
-			num2 := (n / div2) * 10
-			if num > 9 {
-				num = num - num2
+	if n >= 0 {
+		if n == 0 {
+			z01.PrintRune('0')
+		} else {
+			ln := Nlen(n)
+			div := Ndiv(ln)
+			numar := []int{}
+			for b := 0; b <= ln; b++ {
+				num := n / div
+				div2 := div * 10
+				num2 := (n / div2) * 10
+				if num > 9 {
+					num = num - num2
+				}
+				if num != 0 {
+					numar = append(numar, num)
+				}
+				div /= 10
 			}
-			if num != 0 {
-				numar = append(numar, num)
+			numar = Order(numar)
+			for _, i := range numar {
+				z01.PrintRune(rune(i + '0'))
 			}
-			div /= 10
-		}
-		numar = Order(numar)
-		for _, i := range numar {
-			z01.PrintRune(rune(i + '0'))
 		}
 	}
 }

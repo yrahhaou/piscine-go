@@ -22,6 +22,9 @@ func Capitalize(s string) string {
 			} else {
 				str += string(r)
 			}
+			if !IsAlphaNumeric(r) {
+				capitalize = true
+			}
 		} else {
 			if capitalize {
 				capitalize = false

@@ -3,7 +3,7 @@ package piscine
 import "github.com/01-edu/z01"
 
 func EightQueens() {
-	queens := make([]int, 8)
+	queens := []int{1, 2, 3, 4, 5, 6, 7, 8}
 	solve(queens, 0)
 }
 

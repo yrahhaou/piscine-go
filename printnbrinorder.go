@@ -2,21 +2,21 @@ package piscine
 
 import "github.com/01-edu/z01"
 
-func Nlen(n int) int {
-	ln := 0
-	for i := n; i > 0; i /= 10 {
-		ln++
-	}
-	return ln
-}
+// func Nlen(n int) int {
+// 	ln := 0
+// 	for i := n; i > 0; i /= 10 {
+// 		ln++
+// 	}
+// 	return ln
+// }
 
-func Ndiv(ln int) int {
-	div := 1
-	for b := 1; b <= ln; b++ {
-		div *= 10
-	}
-	return div
-}
+// func Ndiv(ln int) int {
+// 	div := 1
+// 	for b := 1; b <= ln; b++ {
+// 		div *= 10
+// 	}
+// 	return div
+// }
 
 func Order(numar []int) []int {
 	for range numar {

@@ -11,6 +11,8 @@ func SplitWhiteSpaces(s string) []string {
 			str = ""
 		}
 	}
-	arr = append(arr, str)
+	if str != "" {
+		arr = append(arr, str)
+	}
 	return arr
 }

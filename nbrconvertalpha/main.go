@@ -24,7 +24,7 @@ func main() {
 		}
 	}
 	for _, i := range arr2 {
-		if i < 0 || i > 26 {
+		if i < 1 || i > 26 {
 			z01.PrintRune(' ')
 		} else {
 			if cap {

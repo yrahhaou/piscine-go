@@ -1,0 +1,16 @@
+package piscine
+
+func SplitWhiteSpaces(s string) []string {
+	var arr []string
+	var str string
+	for _, r := range s {
+		if r != ' ' {
+			str += string(r)
+		} else {
+			arr = append(arr, str)
+			str = ""
+		}
+	}
+	arr = append(arr, str)
+	return arr
+}

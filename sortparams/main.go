@@ -37,18 +37,23 @@ func main() {
 	nums := []string{}
 	uppers := []string{}
 	lowers := []string{}
+	other := []string{}
 	for _, item := range args {
 		if item >= "0" && item <= "9" {
 			nums = append(nums, item)
 		} else if item >= "A" && item <= "Z" {
 			uppers = append(uppers, item)
-		} else {
+		} else if item >= "a" && item <= "z" {
 			lowers = append(lowers, item)
+		} else {
+			other = append(other, item)
 		}
 	}
+	strOther := Sort(other)
 	strNums := Sort(nums)
 	strUpper := Sort(uppers)
 	strLower := Sort(lowers)
+	PrintChar(strOther)
 	PrintChar(strNums)
 	PrintChar(strUpper)
 	PrintChar(strLower)

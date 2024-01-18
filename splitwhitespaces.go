@@ -7,8 +7,10 @@ func SplitWhiteSpaces(s string) []string {
 		if r != ' ' {
 			str += string(r)
 		} else {
-			arr = append(arr, str)
-			str = ""
+			if str != "" {
+				arr = append(arr, str)
+				str = ""
+			}
 		}
 	}
 	if str != "" {

@@ -1,7 +1,7 @@
 package piscine
 
 func AppendRange(min, max int) []int {
-	array := []int{}
+	var array []int
 
 	if min >= max {
 		return array

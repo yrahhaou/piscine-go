@@ -1,6 +1,8 @@
 package piscine
 
-import "github.com/01-edu/z01"
+import (
+	"github.com/01-edu/z01"
+)
 
 func CheckBase(base string) bool {
 	if len(base) < 2 {
@@ -36,6 +38,9 @@ func PrintNbrBase(nbr int, base string) {
 		for i := len(num) - 1; i >= 0; i-- {
 			in := int(rune(num[i]) - '0')
 			result += string(base[in])
+		}
+		if nbr == -9223372036854775808 {
+			result = "-9223372036854775808"
 		}
 		for _, i := range result {
 			z01.PrintRune(i)

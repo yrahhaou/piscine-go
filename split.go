@@ -12,7 +12,6 @@ func Split(s, sep string) []string {
 				char = true
 				arr = append(arr, word)
 				word = ""
-
 			} else {
 				if char {
 					char = false

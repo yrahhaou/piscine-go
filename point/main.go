@@ -21,30 +21,32 @@ func PrintStr(str string) {
 }
 
 func NumToRune(num2 int) {
-	num := '0'
+	num := ""
 	switch num2 {
 	case 0:
-		num = '0'
+		num = "0"
 	case 1:
-		num = '1'
+		num = "1"
 	case 2:
-		num = '2'
+		num = "2"
 	case 3:
-		num = '3'
+		num = "3"
 	case 4:
-		num = '4'
+		num = "4"
 	case 5:
-		num = '5'
+		num = "5"
 	case 6:
-		num = '6'
+		num = "6"
 	case 7:
-		num = '7'
+		num = "7"
 	case 8:
-		num = '8'
+		num = "8"
 	case 9:
-		num = '9'
+		num = "9"
 	}
-	z01.PrintRune(num)
+	for _, i := range num {
+		z01.PrintRune(i)
+	}
 }
 
 func Numlast(num int) {

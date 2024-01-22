@@ -15,9 +15,9 @@ func main() {
 		file, _ := os.Open(args[0])
 
 		arr := make([]byte, 30)
-		file.Read(arr)
+		n, _ := file.Read(arr)
 		file.Close()
-		os.Stdout.Write(arr)
+		os.Stdout.Write(arr[:n])
 		// fmt.Print(string(arr))
 	}
 }

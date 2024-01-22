@@ -20,17 +20,40 @@ func PrintStr(str string) {
 	}
 }
 
-func NumToStr(num int) string {
-	str := ""
-	str2 := ""
-	for num > 0 {
-		str += string(rune(num%10) + '0')
-		num /= 10
+func NumToRune(num2 int) {
+	num := '0'
+	switch num2 {
+	case 0:
+		num = '0'
+	case 1:
+		num = '1'
+	case 2:
+		num = '2'
+	case 3:
+		num = '3'
+	case 4:
+		num = '4'
+	case 5:
+		num = '5'
+	case 6:
+		num = '6'
+	case 7:
+		num = '7'
+	case 8:
+		num = '8'
+	case 9:
+		num = '9'
 	}
-	for i := len(str) - 1; i >= 0; i-- {
-		str2 += string(str[i])
-	}
-	return str2
+	z01.PrintRune(num)
+}
+
+func Numlast(num int) {
+	num2 := 0
+	num3 := 0
+	num2 = num / 10
+	num3 = num % 10
+	NumToRune(num2)
+	NumToRune(num3)
 }
 
 func main() {
@@ -39,8 +62,8 @@ func main() {
 	yStr := ", y = "
 	setPoint(points)
 	PrintStr(xStr)
-	PrintStr(NumToStr(points.x))
+	Numlast(points.x)
 	PrintStr(yStr)
-	PrintStr(NumToStr(points.y))
+	Numlast(points.y)
 	z01.PrintRune('\n')
 }

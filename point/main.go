@@ -60,12 +60,15 @@ func PrintStr(str string) {
 
 func main() {
 	points := &point{}
-	xStr := "x = 42"
-	yStr := ", y = 21"
+	str := "x = 42, y = 21"
+	// yStr := ", y = 21"
 	setPoint(points)
-	PrintStr(xStr)
+	// PrintStr(xStr)
 	// Numlast(points.x)
-	PrintStr(yStr)
+	// PrintStr(yStr)
 	// Numlast(points.y)
+	for _, r := range str {
+		z01.PrintRune(r)
+	}
 	z01.PrintRune('\n')
 }

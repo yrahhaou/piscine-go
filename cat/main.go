@@ -6,7 +6,7 @@ import (
 	"github.com/01-edu/z01"
 )
 
-func print(str string) {
+func printtxt(str string) {
 	for _, i := range str {
 		z01.PrintRune(i)
 	}
@@ -27,16 +27,16 @@ func main() {
 		for _, i := range args {
 			file, err := os.Open(i)
 			if err != nil {
-				er := "ERROR"
-				print(er)
-				print(string(err.Error()))
+				er := "ERROR "
+				printtxt(er)
+				printtxt(string(err.Error()))
 				z01.PrintRune('\n')
 				return
 			}
 			data := make([]byte, 1255)
 			n, _ := file.Read(data)
 			defer file.Close()
-			print(string(data[:n]))
+			os.Stdout.Write(data[:n])
 		}
 	}
 }

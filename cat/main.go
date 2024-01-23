@@ -31,7 +31,7 @@ func main() {
 				printtxt(er)
 				printtxt(string(err.Error()))
 				z01.PrintRune('\n')
-				break
+				os.Exit(1)
 			}
 			data := make([]byte, 1255)
 			n, _ := file.Read(data)

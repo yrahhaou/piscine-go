@@ -27,7 +27,7 @@ func main() {
 		for _, i := range args {
 			file, err := os.Open(i)
 			if err != nil {
-				er := "ERROR "
+				er := "ERROR: "
 				printtxt(er)
 				printtxt(string(err.Error()))
 				z01.PrintRune('\n')

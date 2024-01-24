@@ -6,6 +6,8 @@ func DescendAppendRange(max, min int) []int {
 		for i := max; i > min; i-- {
 			arr = append(arr, i)
 		}
+	} else {
+		return []int{}
 	}
 	return arr
 }

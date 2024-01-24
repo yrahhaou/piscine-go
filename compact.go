@@ -1,11 +1,12 @@
 package piscine
 
 func Compact(ptr *[]string) int {
-	result := 0
+	result := []string{}
 	for _, v := range *ptr {
-		if v != "" {
-			result++
+		if v == "" {
+			result = append(result, v)
 		}
 	}
-	return result
+	*ptr = result
+	return len(result)
 }

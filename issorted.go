@@ -13,8 +13,8 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 	for i := 0; i < len(a)-1; i++ {
 		x := a[i]
 		if f(x, a[i+1]) != 1 {
-			return false
+			return true
 		}
 	}
-	return true
+	return false
 }

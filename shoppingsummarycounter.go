@@ -18,9 +18,9 @@ func ShoppingSummaryCounter(str string) map[string]int {
 	shopping := make(map[string]int)
 	for _, s := range array {
 		if v, ok := shopping[s]; ok {
-			shopping[s]++
-		} else {
 			shopping[s] = v + 1
+		} else {
+			shopping[s] = 1
 		}
 	}
 	return shopping

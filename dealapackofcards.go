@@ -7,10 +7,9 @@ import (
 )
 
 func DealAPackOfCards(deck []int) {
-	cards := len(deck) / 4
-	players := []int{1, 2, 3, 4}
+	cards := 3
 	start := 0
-	for _, player := range players {
+	for player := 1; player <= 4; player++ {
 		fmt.Printf("Player %v:", player)
 		for in, card := range deck {
 			if in+1 > start && in+1 < (player*cards) {

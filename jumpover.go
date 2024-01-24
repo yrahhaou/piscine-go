@@ -1,11 +1,9 @@
 package piscine
 
-import "github.com/01-edu/z01"
-
 func JumpOver(str string) string {
 	newStr := ""
 	if len(str) < 3 || str == "" {
-		z01.PrintRune('\n')
+		newStr += string('\n')
 	} else {
 		in := 3
 		for i, r := range str {
@@ -14,7 +12,14 @@ func JumpOver(str string) string {
 				in += 3
 			}
 		}
-		z01.PrintRune('\n')
+		newStr += string('\n')
 	}
 	return newStr
 }
+
+// s:=""
+// for i,v:=range str{
+// 	if (i+1)%3==0{
+// 		res+=string(v)
+// 	}
+// }

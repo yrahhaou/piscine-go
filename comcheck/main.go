@@ -13,6 +13,7 @@ func main() {
 		for _, item := range arr {
 			if str == item {
 				fmt.Println("Alert!!!")
+				break
 			}
 		}
 	}

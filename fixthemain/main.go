@@ -1,7 +1,7 @@
 package main
 
 import (
-	"fmt"
+	"github.com/01-edu/z01"
 )
 
 type Door struct {
@@ -10,9 +10,9 @@ type Door struct {
 
 func PrintStr(s string) {
 	for _, r := range s {
-		fmt.Printf("%c", r)
+		z01.PrintRune(r)
 	}
-	fmt.Println()
+	z01.PrintRune('\n')
 }
 
 func OpenDoor(ptrDoor *Door) {

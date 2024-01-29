@@ -10,5 +10,5 @@ func ListLast(l *List) interface{} {
 		}
 		return last
 	}
-	return lh
+	return nil
 }

@@ -6,13 +6,22 @@ type NodeI struct {
 }
 
 func ListSort(l *NodeI) *NodeI {
-	current := l
-	var prev *NodeI
-	for current != nil {
-		next := current.Next
-		current.Next = prev
-		prev = current
-		current = next
+	if l == nil || l.Next == nil {
+		return nil
 	}
-	return prev
+	for {
+		swapped := false
+		current := l
+		for current.Next != nil {
+			if current.Data > current.Next.Data {
+				current.Data, current.Next.Data = current.Next.Data, current.Data
+				swapped = true
+			}
+			current = current.Next
+		}
+		if !swapped {
+			break
+		}
+	}
+	return l
 }

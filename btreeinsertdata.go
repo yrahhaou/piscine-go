@@ -9,20 +9,13 @@ func BTreeInsertData(root *TreeNode, data string) *TreeNode {
 	if root == nil {
 		return &TreeNode{Data: data}
 	}
-	if data >= root.Data {
-		if root.Right == nil {
-			root.Right = BTreeInsertData(root.Right, data)
-			root.Left.Parent = root
-		} else {
-			BTreeInsertData(root.Right, data)
-		}
-	} else {
-		if root.Left == nil {
-			root.Left = BTreeInsertData(root.Left, data)
-			root.Right.Parent = root
-		} else {
-			BTreeInsertData(root.Left, data)
-		}
+
+	if data < root.Data {
+		root.Left = BTreeInsertData(root.Left, data)
+		root.Left.Parent = root
+	} else if data > root.Data {
+		root.Right = BTreeInsertData(root.Right, data)
+		root.Right.Parent = root
 	}
 	return root
 }

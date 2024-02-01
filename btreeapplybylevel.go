@@ -1,9 +1,9 @@
 package piscine
 
 var (
+	start = true
 	left  = true
 	right = false
-	start = true
 )
 
 func BTreeApplyByLevel(root *TreeNode, f func(...interface{}) (int, error)) {

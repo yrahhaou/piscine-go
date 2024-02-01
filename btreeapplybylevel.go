@@ -26,6 +26,9 @@ func BTreeApplyByLevel(root *TreeNode, f func(...interface{}) (int, error)) {
 		right = false
 		newroot = root.Right
 	}
+	if root.Left == nil && root.Right == nil {
+		return
+	}
 	if root.Left != nil || root.Right != nil {
 		BTreeApplyByLevel(newroot, f)
 	}

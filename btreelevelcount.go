@@ -1,21 +1,14 @@
 package piscine
 
 func BTreeLevelCount(root *TreeNode) int {
-	lcount := 1
-	rcount := 1
-	lr := root
-	rr := root
-	// rightcount := 0
-	for lr != nil {
-		lcount++
-		lr = lr.Left
+	if root == nil {
+		return 0
 	}
-	for rr != nil {
-		rcount++
-		rr = rr.Right
+	left := BTreeLevelCount(root.Left)
+	right := BTreeLevelCount(root.Right)
+
+	if left > right {
+		return left + 1
 	}
-	if lcount > rcount {
-		return lcount
-	}
-	return rcount
+	return right + 1
 }
